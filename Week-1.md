@@ -1,5 +1,6 @@
 # Maandag 15 april
 ## Analyseren
+> Ontwerp en maak een interactieve functionaliteit voor je opdrachtgever. Hiervoor moet je data opslaan met een formulier en POST en ga je client-side de website verrijken met loading states, feedback en success states.
 
 ### Definitions of done
 *  Je website is online gepubliceerd
@@ -10,14 +11,22 @@
 *  Je toont aan dat je in de testfase verschillende methoden en technieken hebt ingezet om te testen of jouw website voldoet aan standaarden en gebruiksvriendelijk is
 *  Je hebt client-side Javascript gebruikt om de interface te verrijken
 
-_!!Bekijk de verschillende fases van de DLC en wat je per fase gaat doen!!_
-
-
-**Opdracht:** Ontwerp en maak een interactieve functionaliteit voor je opdrachtgever. Hiervoor moet je data opslaan met een formulier en POST en ga je client-side de website verrijken met loading states, feedback en success states.
-
+**Werkwijze:**
 1. De Core Functionality bouwen in HTML, zo nodig met server-side rendering. De content layer. Zodat de website het in de meest eenvoudige vorm goed doet. 
 1. CSS toevoegen voor de Presentation Layer. 
 1. Extra enhancements toevoegen om de User Experience te verbeteren.
 
-### [Project board](https://github.com/fdnd-agency/tumi-mundo/projects?query=is%3Aopen)
+Wat ga ik per fase doen?
+
+**Analyseren:** Inventariseren wat er moet gebeuren om de taak uit te voeren, user story, DOD en projectboard aanmaken.
+**Ontwerpen:** Wireflow en UML diagram maken voor de gekozen user story / interactie.
+**Bouwen:** Code enahncen en array maken voor de nieuwe playlist
+**Testen: ** Performance test, code door de validator halen en een toegankelijkheidstest doen met lighthouse test. De site op verschillende browsers en devices testen.
+**Integreren:** De site via render Live zetten. 
+
+[Project board](https://github.com/fdnd-agency/tumi-mundo/projects?query=is%3Aopen) , 
 [Project board 2](https://github.com/users/Hadil24A/projects/1/views/1)
+
+#### User story
+De gebruiker wil een playlist kunnen aanmaken. Als developer ga ik extra enhancements toevoegen om de User Experience te verbeteren
+
