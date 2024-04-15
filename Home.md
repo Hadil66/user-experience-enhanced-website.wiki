@@ -10,7 +10,10 @@
 *  Je toont aan dat je in de testfase verschillende methoden en technieken hebt ingezet om te testen of jouw website voldoet aan standaarden en gebruiksvriendelijk is
 *  Je hebt client-side Javascript gebruikt om de interface te verrijken
 
-**Doel:** Ontwerp en maak een interactieve functionaliteit voor je opdrachtgever. Hiervoor moet je data opslaan met een formulier en POST en ga je client-side de website verrijken met loading states, feedback en success states.
+_!!Bekijk de verschillende fases van de DLC en wat je per fase gaat doen!!_
+
+
+**Opdracht:** Ontwerp en maak een interactieve functionaliteit voor je opdrachtgever. Hiervoor moet je data opslaan met een formulier en POST en ga je client-side de website verrijken met loading states, feedback en success states.
 
 1. De Core Functionality bouwen in HTML, zo nodig met server-side rendering. De content layer. Zodat de website het in de meest eenvoudige vorm goed doet. 
 1. CSS toevoegen voor de Presentation Layer. 
