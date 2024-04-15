@@ -20,3 +20,4 @@ _!!Bekijk de verschillende fases van de DLC en wat je per fase gaat doen!!_
 1. Extra enhancements toevoegen om de User Experience te verbeteren.
 
 ### [Project board](https://github.com/fdnd-agency/tumi-mundo/projects?query=is%3Aopen)
+[Project board 2](https://github.com/users/Hadil24A/projects/1/views/1)
