@@ -28,7 +28,9 @@
 [Project board 2](https://github.com/users/Hadil24A/projects/1/views/1)
 
 #### User story
-De gebruiker wil een playlist kunnen aanmaken. Als developer ga ik extra enhancements toevoegen om de User Experience te verbeteren
+* De gebruiker wil een playlist kunnen aanmaken. Als developer ga ik extra enhancements toevoegen om de User Experience te verbeteren
+* Als gebruiker wil ik een playlist kunnen markeren als favoriet
+
 
 ## Ontwerpen
 ### Wireflow 
