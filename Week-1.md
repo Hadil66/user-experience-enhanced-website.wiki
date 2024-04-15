@@ -16,13 +16,13 @@
 1. CSS toevoegen voor de Presentation Layer. 
 1. Extra enhancements toevoegen om de User Experience te verbeteren.
 
-Wat ga ik per fase doen?
+**Wat ga ik per fase doen?**
 
-**Analyseren:** Inventariseren wat er moet gebeuren om de taak uit te voeren, user story, DOD en projectboard aanmaken.
-**Ontwerpen:** Wireflow en UML diagram maken voor de gekozen user story / interactie.
-**Bouwen:** Code enahncen en array maken voor de nieuwe playlist
-**Testen: ** Performance test, code door de validator halen en een toegankelijkheidstest doen met lighthouse test. De site op verschillende browsers en devices testen.
-**Integreren:** De site via render Live zetten. 
+* **Analyseren:** Inventariseren wat er moet gebeuren om de taak uit te voeren, user story, DOD en projectboard aanmaken.
+* **Ontwerpen:** Wireflow en UML diagram maken voor de gekozen user story / interactie.
+* **Bouwen:** Refactoren, code enahncen en array maken voor de nieuwe playlist
+* **Testen:** Performance test, code door de validator halen en een toegankelijkheidstest doen met lighthouse test. De site op verschillende browsers en devices testen.
+* **Integreren:** De site via render Live zetten. 
 
 [Project board](https://github.com/fdnd-agency/tumi-mundo/projects?query=is%3Aopen) , 
 [Project board 2](https://github.com/users/Hadil24A/projects/1/views/1)
@@ -30,3 +30,14 @@ Wat ga ik per fase doen?
 #### User story
 De gebruiker wil een playlist kunnen aanmaken. Als developer ga ik extra enhancements toevoegen om de User Experience te verbeteren
 
+## Ontwerpen
+### Wireflow 
+<img src="https://github.com/Hadil24A/the-web-is-for-everyone-interactive-functionality/assets/144008714/ba0c2b4a-7cc5-4818-bba5-2a98c263d644" width="600px">
+
+Ik heb een wireflow gemaakt daaronder heb ik de routes aangegeven. Ook heb ik de data genoteerd die opgehaald of gepost wordt.
+
+### UML diagram
+<img src="https://github.com/Hadil24A/the-web-is-for-everyone-interactive-functionality/assets/144008714/c2d75e9d-36ed-4e32-bcdd-6b47da5246d1" width="600px">
+
+## Bouwen
+Als eerst heb ik de oude code in deze nieuwe repo gezet en ben begonnen met refactoren. 
