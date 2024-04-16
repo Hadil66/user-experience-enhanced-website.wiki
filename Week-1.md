@@ -43,4 +43,8 @@ Ik heb een wireflow gemaakt daaronder heb ik de routes aangegeven. Ook heb ik de
 
 # Dinsdag 16 april
 ## Bouwen
-Als eerst heb ik de oude code in deze nieuwe repo gezet en ben begonnen met refactoren. 
+Als eerst heb ik de oude code in deze nieuwe repo gezet en ben begonnen met refactoren. -> [commit](https://github.com/Hadil24A/user-experience-enhanced-website/commit/6c50914ccf70ae05f63baa8799d7d00694aa8a93)
+
+## Ontwerpen
+## UI states
+<img src="https://github.com/Hadil24A/user-experience-enhanced-website/assets/144008714/d597127b-cc5b-4e89-9801-6c7e2623e9bb" width="300px">
