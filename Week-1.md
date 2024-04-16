@@ -48,3 +48,7 @@ Als eerst heb ik de oude code in deze nieuwe repo gezet en ben begonnen met refa
 ## Ontwerpen
 ### UI states
 <img src="https://github.com/Hadil24A/user-experience-enhanced-website/assets/144008714/d597127b-cc5b-4e89-9801-6c7e2623e9bb" width="300px">
+
+### UML Diagram
+<img src="https://github.com/Hadil24A/user-experience-enhanced-website/assets/144008714/51abc9f9-12d6-4693-92b5-52eb15d7b7ef" width="300px">
+
