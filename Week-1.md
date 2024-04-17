@@ -54,7 +54,7 @@ Als eerst heb ik de oude code in deze nieuwe repo gezet en ben begonnen met refa
 
 # Woensdag 17 april
 ## Bouwen
-In deze [commit](https://github.com/Hadil24A/user-experience-enhanced-website/commit/bd84e5dc4c849587441456ad8b162c637f765717) laat ik zien dat ik de afbeeldingen in de ejs een height en width gegeven die ik uit de database heb opgehaald. Dat heb ik gedaan met deze code:
+In deze [commit](https://github.com/Hadil24A/user-experience-enhanced-website/commit/bd84e5dc4c849587441456ad8b162c637f765717) laat ik zien dat ik de afbeeldingen in de ejs een height en width gegeven die ik uit de database heb opgehaald. Dat heb ik gedaan om cumulative layout shift te voorkomen. 
 ```
 fetchJson('https://fdnd-agency.directus.app/items/tm_playlist?fields=*,image.id,image.height,image.width'),
 ```
