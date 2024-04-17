@@ -52,3 +52,7 @@ Als eerst heb ik de oude code in deze nieuwe repo gezet en ben begonnen met refa
 ### UML Diagram
 <img src="https://github.com/Hadil24A/user-experience-enhanced-website/assets/144008714/51abc9f9-12d6-4693-92b5-52eb15d7b7ef" width="300px">
 
+# Woensdag 17 april
+## Bouwen
+- Img height en width aanroepen directus
+- like button
