@@ -63,6 +63,6 @@ fetchJson('https://fdnd-agency.directus.app/items/tm_playlist?fields=*,image.id,
 alt="playlist" height="<%= playlist.image.height %>" width="<%= playlist.image.width %>">
 ```
 
-# Donderdag 18 april 
+# Donderdag 18 april , Vrijdag 19 april 
 ## Bouwen 
 ### Like button 🥲
