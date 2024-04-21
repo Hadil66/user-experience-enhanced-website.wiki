@@ -69,6 +69,8 @@ alt="playlist" height="<%= playlist.image.height %>" width="<%= playlist.image.w
 [Commit Like button](6acf83017201a89f16525fec27bfe559cccc431f)
 
 Met behulp van teamgenoten, Joost en het voorbeeld van Krijn heb ik deze code geschreven. 
+> EJS
+
 ```
 <article class="likedPlaylists">
             <h4>Liked playlists</h4>
@@ -103,6 +105,8 @@ Met behulp van teamgenoten, Joost en het voorbeeld van Krijn heb ik deze code ge
         </article>
 ```
 
+> Server-side JavaScript
+
 ```
 let favourites = [];
 
@@ -128,3 +132,57 @@ let favourites = [];
       }
   });
 ```
+# Zondag 21 April
+## Testen
+### Performance test
+> Desk-top version
+
+Uit de performance test kwam een score uit van 100 🎉
+ 
+* **First Contentful Paint (FCP):**
+De eerste weergave met content is op de desktop 0,5 seconden dat is vrij snel tot de eerste tekst of afbeelding wordt weergegeven.
+
+* **Total Blocking Time:**
+De totale blokkeertijd is de som van alle perioden tussen Eerste tekenbewerking met content (FCP) en Tijd tot interactief. Op de desktop is dat 0ms.
+
+* **Speedindex:**
+Snelheidsindex laat zien hoe snel de content van een pagina zichtbaar is. Op de desktop version heeft de speedindex score van 0,6s.
+
+* **Largest Contentful Paint (LCP):**
+De Largest Contentful Paint geeft het tijdstip aan waarop de grootste tekst of afbeelding is weergegeven. De desktop version heeft een score van 0,7s.
+
+* **Cumulative Layout Shift:**
+De Cumulative Layout Shift meet beweging van de zichtbare elementen binnen de viewport. Op de mobile is dat 0 en op de desktop is dat 0.
+
+***
+
+> Mobile version
+
+Uit de performance test kwam een score uit van 91.
+ 
+* **First Contentful Paint (FCP):**
+De eerste weergave met content is op mobile 1,2 seconden dat is vrij snel tot de eerste tekst of afbeelding wordt weergegeven.
+
+* **Total Blocking Time:**
+De totale blokkeertijd is de som van alle perioden tussen Eerste tekenbewerking met content (FCP) en Tijd tot interactief. Op mobile is dat 0ms.
+
+* **Speedindex:**
+Snelheidsindex laat zien hoe snel de content van een pagina zichtbaar is. Op de mobile version heeft de speedindex score van 1,4s.
+
+* **Largest Contentful Paint (LCP):**
+De Largest Contentful Paint geeft het tijdstip aan waarop de grootste tekst of afbeelding is weergegeven. De mobile version heeft een score van 3,4s. Dat is aanzienlijk langer dan op de desk-top versie.
+
+* **Cumulative Layout Shift:**
+De Cumulative Layout Shift meet beweging van de zichtbare elementen binnen de viewport. Op de mobile is dat 0 en op de desktop is dat 0,032.
+
+<img src="https://github.com/Hadil24A/user-experience-enhanced-website/assets/144008714/9274fe3c-03c7-4632-bed3-782eb4dc6356" height="150px">
+
+<img src="https://github.com/Hadil24A/user-experience-enhanced-website/assets/144008714/f94a00a5-3fd9-44d1-9e68-9ecdc8b6af5f" height="150px">
+
+### Accessibility test
+De toegankelijkheidstest gaf een score van 58, dat is vrij laag. Om een hogere score te krijgen, moet ik 
+* de knoppen een meer toegankelijke naam geven;
+* de links een herkenbare naam geven (tijdelijk een #);
+* het contrast verhogen (wit op blauw 😞);
+* het ID voor de language button naar een class veranderen aangezien er meerdere talen zijn);
+* (li heeft een class ?)
