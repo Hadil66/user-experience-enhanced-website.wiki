@@ -66,3 +66,65 @@ alt="playlist" height="<%= playlist.image.height %>" width="<%= playlist.image.w
 # Donderdag 18 april , Vrijdag 19 april 
 ## Bouwen 
 ### Like button 🥲
+[Commit Like button](6acf83017201a89f16525fec27bfe559cccc431f)
+
+Met behulp van teamgenoten, Joost en het voorbeeld van Krijn heb ik deze code geschreven. 
+```
+<article class="likedPlaylists">
+            <h4>Liked playlists</h4>
+            <a href="#">
+                <% let filteredPlaylist = playlist.filter(playlist => favourites[playlist.id]); %>
+                <% if (filteredPlaylist.length > 0) { %>
+                <ul class="playlist">
+                    <% filteredPlaylist.forEach(playlist => { %>
+                    <li>
+                        <% if (playlist.image) { %> 
+                        <img src="https://fdnd-agency.directus.app/assets/<%= playlist.image.id %>" alt="playlist" 
+                            height="<%= playlist.image.height %>" width="<%= playlist.image.width %>"> 
+                        <%  } else { %>
+                        <img src="./images/placeholder.png" alt="placeholder">
+                        <% } %>    
+                        <p><%= playlist.title %></p>
+                        <a href="#" class="playPlaylist" type="button"><%- include('./partials/playbuttonSVG') %> </a>
+                        <p>31 min. 55sec</p>
+    
+                        <form method="POST" action="/<%= playlist.id %>/like-or-unlike">
+                        <button class="unlike-button" title="unlike playlist" type="submit" name="action" value="unlike">                                        
+                            <%- include('./partials/filledHeartSVG') %>
+                        </button>
+                        </form>
+                    </li>
+                    <% }) %>
+                </ul>
+                <% } else { %>
+                <p class="no-playlist">You currently have no liked playlists</p>
+                <% } %>
+            </a>
+        </article>
+```
+
+```
+let favourites = [];
+
+  app.post('/lessons', function(request, response) {
+      response.render('playlist');
+      
+      let action = request.body.action;
+  
+      if (action === 'like') {
+
+          let playlistId = Number(request.params.playlistId);
+          favourites[playlistId] = true;
+      } else if (action === 'unlike') {
+
+          let playlistId = Number(request.params.playlistId);
+          favourites[playlistId] = false;
+      }
+  
+      if (request.body.enhanced) {
+          response.render('playlist');
+      } else {
+          response.redirect(303, '/lessons');
+      }
+  });
+```
