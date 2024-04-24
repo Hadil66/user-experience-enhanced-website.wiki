@@ -8,9 +8,9 @@ Afgelopen zondag heb ik een performance test uitgevoerd. [Performance test 1](ht
 
 ```
 <picture>
-                                <source srcset="https://fdnd-agency.directus.app/assets/<%= playlist.image.id %>.avif" type="image.avif">
-                                <source srcset="https://fdnd-agency.directus.app/assets/<%= playlist.image.id %>.webp" type="image.webp">        
-                                    <img src="https://fdnd-agency.directus.app/assets/<%= playlist.image.id %>" alt="playlist" 
-                                height="<%= playlist.image.height %>" width="<%= playlist.image.width %>"> 
-                            </picture>
+  <source srcset="https://fdnd-agency.directus.app/assets/<%= playlist.image.id %>.avif" type="image.avif">
+  <source srcset="https://fdnd-agency.directus.app/assets/<%= playlist.image.id %>.webp" type="image.webp">        
+     <img src="https://fdnd-agency.directus.app/assets/<%= playlist.image.id %>" alt="playlist" 
+     height="<%= playlist.image.height %>" width="<%= playlist.image.width %>"> 
+</picture>
 ```
