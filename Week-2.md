@@ -14,3 +14,5 @@ Afgelopen zondag heb ik een performance test uitgevoerd. [Performance test 1](ht
      height="<%= playlist.image.height %>" width="<%= playlist.image.width %>"> 
 </picture>
 ```
+
+Ik heb krijg nog dezelfde score namelijk 91 op mobile en 100 op desktop. IK krijg nu niet meer in de diagnostics 'Serve images in next-gen formats' te zien. 
