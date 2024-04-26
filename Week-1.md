@@ -69,7 +69,7 @@ alt="playlist" height="<%= playlist.image.height %>" width="<%= playlist.image.w
 [Commit Like button](6acf83017201a89f16525fec27bfe559cccc431f)
 
 Met behulp van teamgenoten, Joost en het voorbeeld van Krijn heb ik deze code geschreven. 
-> EJS
+#### EJS
 
 ```
 <article class="likedPlaylists">
@@ -105,7 +105,7 @@ Met behulp van teamgenoten, Joost en het voorbeeld van Krijn heb ik deze code ge
         </article>
 ```
 
-> Server-side JavaScript
+#### Server-side JavaScript
 
 ```
 let favourites = [];
