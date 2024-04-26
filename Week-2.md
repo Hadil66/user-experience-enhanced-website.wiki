@@ -82,3 +82,18 @@ Ook heb ik de UI states voor de like button toegevoegd. [Commit](https://github.
 ```
 
 Als laatst heb geprobeerd de like button te verbeteren. Ik heb mijn code met die van teamgenoten vergeleken en aangepast. => [Commit](https://github.com/Hadil24A/user-experience-enhanced-website/commit/8f01a422cab9205c1a39fd62eefe035af30109e7)
+
+
+# Vrijdag 36 April 
+## Analyseren
+### Code en design review server-side javascript
+
+**Feedback krijn:**
+- geen try en catch gebruiken (niet netjes)
+- label bij een select
+- heading binnen een form -> een fieldset met legend ervan maken 
+- niet altijd () => gebruiken maar ook function () (voor nu wat duidelijker) ook met promise all
+- geen werkwoorden in links (voor betere url design)
+- classlist toggle gebruiken bij alles, niet display block
+
+=> omzetten naar issues
