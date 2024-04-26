@@ -81,4 +81,4 @@ Ook heb ik de UI states voor de like button toegevoegd. [Commit](https://github.
 }
 ```
 
-Als laatst heb de like button gefixt. Het is nu zichtbaar dat er een playlist geliket wordt.
+Als laatst heb geprobeerd de like button te verbeteren. Ik heb mijn code met die van teamgenoten vergeleken en aangepast. => [Commit](https://github.com/Hadil24A/user-experience-enhanced-website/commit/8f01a422cab9205c1a39fd62eefe035af30109e7)
