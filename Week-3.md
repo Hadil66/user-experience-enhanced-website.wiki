@@ -28,9 +28,14 @@ Ik heb een nieuw idee bedacht voor de loading state en geschetst. Het hartje wor
 - Meer animaties toevoegen!
 
 # Woensdag 8 mei 
+## Sprint review
+?format=avif en ?format=webp
+
 ## Analyseren
 [Lighthouse test week 1](https://github.com/Hadil24A/user-experience-enhanced-website/wiki/Week-1#accessibility-test)
 
 Nu heb ik een score van 62. 
 
 <img src="https://github.com/Hadil24A/user-experience-enhanced-website/assets/144008714/e247f9c8-3d5c-47ef-85d9-c0855cf18cbf" width="400px">
+
+
