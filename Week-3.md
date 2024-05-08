@@ -26,3 +26,11 @@ Ik heb een nieuw idee bedacht voor de loading state en geschetst. Het hartje wor
 ## Sprint review met de opdrachtgever
 - Goede animatie, misschien beter als het niet 1 keer geanimeerd wordt maar meerdere keren aangezien deze site voor kinderen is.
 - Meer animaties toevoegen!
+
+# Woensdag 8 mei 
+## Analyseren
+[Lighthouse test week 1](https://github.com/Hadil24A/user-experience-enhanced-website/wiki/Week-1#accessibility-test)
+
+Nu heb ik een score van 62. 
+
+<img src="https://github.com/Hadil24A/user-experience-enhanced-website/assets/144008714/e247f9c8-3d5c-47ef-85d9-c0855cf18cbf" width="400px">
