@@ -187,7 +187,7 @@ De toegankelijkheidstest gaf een score van 58, dat is vrij laag. Om een hogere s
 * het ID voor de language button naar een class veranderen aangezien er meerdere talen zijn);
 * (li heeft een class ?)
 
-=> Contrast verhoogd!!
+=> Contrast verhoogd!! Zie [Week 3](https://github.com/Hadil24A/user-experience-enhanced-website/wiki/Week-3#analyseren)
 
 <img src="https://github.com/Hadil24A/user-experience-enhanced-website/assets/144008714/9dad70e5-fa13-4384-8835-28a2b03bb369" height="150px">
 
